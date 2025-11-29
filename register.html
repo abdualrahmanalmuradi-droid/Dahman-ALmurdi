@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+     <title>Abdulrahman Al-muradi</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">مدرسة مناهل العلم </div>
+    <ul>
+        <li><a href="system.html">الرئيسية</a></li>
+        <li><a href="register.html">تسجيل الطلاب</a></li>
+        <li><a href="students.html">عرض الطلاب</a></li>
+        <li><a href="crud.html">java</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <h2 style="text-align:center; margin:20px;">تسجيل طالب جديد</h2>
+
+    <form id="studentForm">
+
+        <label>اسم الطالب</label>
+        <input type="text" id="name" required>
+
+        <label>العمر</label>
+        <input type="number" id="age" required>
+
+        <label>الصف الدراسي</label>
+        <select id="grade">
+            <option>الأول</option>
+            <option>الثاني</option>
+            <option>الثالث</option>
+            <option>الرابع</option>
+            <option>الخامس</option>
+            <option>السادس</option>
+            <option>السابع</option>
+            <option>الثامن</option>
+            <option>التاسع</option>
+            <option>أول ثانوي</option>
+            <option>ثاني ثانوي</option>
+            <option>ثالث ثانوي</option>
+        </select>
+
+        <label>رقم ولي الأمر</label>
+        <input type="text" id="phone" required>
+
+        <button type="submit">تسجيل</button>
+
+    </form>
+</div>
+
+<footer>دهمان المرادي<br>T : 779192885 <br> gmail: dhmanalmurady<br>@gmail.com </footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

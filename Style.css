@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: #838486;
+    direction: rtl;
+}
+
+/* NAVBAR */
+nav {
+    background: #103813;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+nav .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Home Page Box */
+.home-box {
+    background: white;
+    padding: 40px;
+    margin-top: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px #ccc;
+}
+
+.home-box h1 {
+    margin-bottom: 20px;
+    background: #103813;
+    color: white;
+    font-size: 32px;
+}
+
+
+.cont{
+    width: 100%;
+    height: 90vb;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.cont img{
+    border-radius: 12px;
+}
+h3{
+   margin-bottom: 20px;
+    background: #103813;
+    color: white;
+    font-size: 32px;
+}  
+
+
+/* FORM */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ccc;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    background: #103813;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: #103813;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #022e06;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    text-align: center;
+    padding: 100px;
+    background: #022e06;
+    color: white;
+    margin-top: 80px;
+}
